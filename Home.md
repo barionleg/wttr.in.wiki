@@ -1,5 +1,6 @@
 [Welcome to the wttr.in wiki!](https://github.com/barionleg/wttr.in/wiki/Home/)
 
+lokalt:  G:/WEBB_OFFLINE/weather_wttr/wttr/wttr.in/chubin/wttr.in/stargazers.htm
 
 https://barionleg.github.io/wttr.in/index.html
 
