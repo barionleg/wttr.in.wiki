@@ -1,4 +1,6 @@
-Welcome to the wttr.in wiki!
+[Welcome to the wttr.in wiki!](https://github.com/barionleg/wttr.in/wiki/Home/)
 
 
 https://barionleg.github.io/wttr.in/index.html
+
+<img width="680" height="447" alt="image" src="https://github.com/user-attachments/assets/a4c40848-dcdb-4d2c-ac3f-e165b644cc7b" />
